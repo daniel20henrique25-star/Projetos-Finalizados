@@ -1,0 +1,131 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+.main--container {
+    background-color: cadetblue;
+    height: auto;
+    width: auto;
+    margin: 1.5rem;
+    padding:  0 2rem;
+    border-radius: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 10rem;
+}
+
+form {
+    width: 25rem;
+    max-width: 800px;
+    margin: 3rem auto;
+    padding: 2rem;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.main--voltar {
+  margin: 1.2rem auto;
+}
+
+.main--login {
+  margin: 1.2rem auto; 
+}
+
+.button--login {
+  opacity: 0%;
+}
+
+form h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #142F4A;
+}
+
+.input {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-bottom: 1.2rem;
+}
+
+.input label {
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  color: #333;
+}
+
+.input input[type="text"] {
+    padding: 0.7rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+
+.input input[type="password"] {
+    padding: 0.7rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.input input:focus {
+  border-color: #4A90E2;
+  outline: none;
+}
+
+.checkbox-group {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.checkbox-group label {
+    font-weight: normal;
+    color: #444;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1rem;
+}
+
+button[type="submit"] {
+  width: 100%;
+  padding: 0.8rem;
+  background-color: #142F4A;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: #4A90E2;
+}
+.btn_voltar{
+  width: auto;
+  padding: 0.8rem 3.5rem;
+  background-color: #142F4A;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  height: 10%;
+  align-items: center;
+}
+
+.btn_voltar:hover {
+  background-color: #4A90E2;
+}
